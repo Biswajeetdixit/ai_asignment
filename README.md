@@ -38,7 +38,7 @@ ActionAI bridges that gap by turning **thinking into doing** instantly.
 
 ![Demo](./demo.gif)
 
-## ⚙️ How to Run Locally
+## ⚙️ How to Run Locally r
 
 ### 1️⃣ Clone the repo
 ```bash
